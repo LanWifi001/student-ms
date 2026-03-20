@@ -5,14 +5,15 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 
-class Student extends Model
+class Product extends Model
 {
     use HasFactory;
 
     protected $fillable = [
-        'student_id',
         'name',
-        'course',
-        'year',
+        'description',
+        'price',
+        'stock',
+        'category',
     ];
 }
